@@ -1,0 +1,4 @@
+google-cloud-bigquery
+anthropic
+rich
+python-dotenv
